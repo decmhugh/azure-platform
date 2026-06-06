@@ -1,0 +1,27 @@
+tenants:
+  contoso-retail:
+    tenant_code: contoso
+    display_name: Contoso Retail
+    environment: prod
+    isolation_mode: shard
+    shard_id: shard-a
+    preferred_region: eastus
+    subscription_mode: shared-shard
+    owner_group: g-saaS-contoso
+    cost_center: cc-1001
+    tags:
+      data_classification: confidential
+      business_unit: retail
+  fabrikam-health:
+    tenant_code: fabrikam
+    display_name: Fabrikam Health
+    environment: prod
+    isolation_mode: dedicated-subscription
+    shard_id: dedicated-fabrikam
+    preferred_region: westus2
+    subscription_mode: dedicated
+    owner_group: g-saaS-fabrikam
+    cost_center: cc-2008
+    tags:
+      data_classification: regulated
+      business_unit: healthcare
